@@ -31,5 +31,5 @@ Travel-ассистент с LangGraph orchestration, RAG-поиском по р
 **Python, FastAPI, LangGraph, LangChain, RAG, MCP, PostgreSQL, Redis, Docker, GitHub Actions, Alembic, Prometheus**
 
 ## 📫 Контакты
-- Email: zaharikafona@example.com
+- Email: zaharikafona@gmail.com
 - Telegram: [@zachhew](https://t.me/zachhew)
