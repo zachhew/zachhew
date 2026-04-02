@@ -1,4 +1,4 @@
-# Захар | Python / LLM Engineer 🦔
+# Захар | Python / LLM Engineer
 
 Привет. Я занимаюсь backend-разработкой и проектами в области LLM.
 
