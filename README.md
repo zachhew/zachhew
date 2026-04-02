@@ -1,6 +1,6 @@
 # Захар | Python / LLM Engineer 🦔
 
-Привет. Я занимаюсь backend-разработкой и проектами в области LLM-приложений.
+Привет. Я занимаюсь backend-разработкой и проектами в области LLM.
 
 Мне особенно интересны системы, в которых модель — это только часть решения: **RAG, MCP, multi-agent workflow, tool-based integration, retrieval quality, evaluation и инженерная обвязка вокруг всего этого**.
 
